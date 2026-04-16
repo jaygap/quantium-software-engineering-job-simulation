@@ -18,8 +18,8 @@ import plotly.express as px
 from dash import Input, Output, dcc, html
 
 
-DATA_DIR = Path("data")
-FORMATTED_DATA_FILE = Path("formatted_output.csv")
+DATA_DIR = PROJECT_ROOT / "data"
+FORMATTED_DATA_FILE = PROJECT_ROOT / "formatted_output.csv"
 
 
 def load_sales_data() -> pd.DataFrame:
