@@ -1,0 +1,98 @@
+:root {
+  --bg-top: #ffe8c2;
+  --bg-bottom: #fff4e6;
+  --panel: #fffaf2;
+  --accent: #b13a00;
+  --accent-deep: #7f2900;
+  --text-main: #1f2a44;
+  --text-soft: #4d5a75;
+  --focus: #083d77;
+  --border: #f2cf9f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: linear-gradient(170deg, var(--bg-top) 0%, var(--bg-bottom) 55%, #fffdf9 100%);
+  color: var(--text-main);
+}
+
+.app-shell {
+  max-width: 1040px;
+  margin: 2.2rem auto;
+  padding: 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+  box-shadow: 0 16px 40px rgba(127, 41, 0, 0.15);
+}
+
+.app-title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  letter-spacing: 0.02em;
+  color: var(--accent-deep);
+}
+
+.app-subtitle {
+  margin: 0.6rem 0 1.2rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--text-soft);
+}
+
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff2df;
+}
+
+.control-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7a3a10;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: var(--accent);
+  transform: scale(1.05);
+}
+
+#sales-line-chart {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #fff8ed;
+  padding: 0.2rem;
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    margin: 1rem 0.75rem;
+    padding: 1rem;
+  }
+
+  .radio-group {
+    gap: 0.45rem 0.8rem;
+    font-size: 0.92rem;
+  }
+}
